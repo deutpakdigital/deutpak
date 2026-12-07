@@ -16,8 +16,8 @@ const socials = [
 ];
 
 const languages: { code: Language; label: string }[] = [
-  { code: "en", label: "English" },
   { code: "de", label: "Deutsch" },
+  { code: "en", label: "English" },
 ];
 
 const heading = "text-xs font-semibold uppercase tracking-[0.18em] text-gray-500 mb-6";
